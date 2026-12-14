@@ -1,0 +1,6 @@
+@TP3_Web_HostAddress = http://localhost:5156
+
+GET {{TP3_Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
